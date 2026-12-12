@@ -370,6 +370,6 @@ El proyecto se subió a Git en tres partes, una por integrante:
 
 | Parte | Integrante | Contenido |
 |---|---|---|
-| 1 – Estructura, fuentes y Bronze | Integrante 1 | `data/source/`, `.gitignore`, scripts `00`, `01`, `02` |
-| 2 – Silver y modelo Gold | Integrante 2 | scripts `03`, `04`, `05` |
-| 3 – Hechos incrementales, pruebas y documentación | Integrante 3 | scripts `06`, `07`, `08`, `09`, `README.md` |
+| 1 – Estructura, fuentes y Bronze | Jereny Mendoza Ramirez | `data/source/`, `.gitignore`, scripts `00`, `01`, `02` |
+| 2 – Silver y modelo Gold | Deyner Ramirez Boza| scripts `03`, `04`, `05` |
+| 3 – Hechos incrementales, pruebas y documentación | Roy Acuña Piedra | scripts `06`, `07`, `08`, `09`, `README.md` |
