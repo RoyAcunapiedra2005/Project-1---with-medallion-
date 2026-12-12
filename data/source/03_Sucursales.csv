@@ -1,0 +1,11 @@
+﻿IdSucursal;CodigoSucursal;Nombre;Provincia;Canton;Estado
+1;SJ-001;Sucursal San José Centro;San José;San José;A
+2;AL-001;Sucursal Alajuela;Alajuela;Alajuela;A
+3;HE-001;Sucursal Heredia;Heredia;Heredia;A
+4;CA-001;Sucursal Cartago;Cartago;Cartago;A
+5;LI-001;Sucursal Liberia;Guanacaste;Liberia;A
+6;PU-001;Sucursal Puntarenas;Puntarenas;Puntarenas;A
+7;LI-002;Sucursal Limón;Limón;Limón;A
+8;SJ-002;Sucursal Escazú;San José;Escazú;A
+9;SJ-003;Sucursal Desamparados;San José;Desamparados;A
+10;AL-002;Sucursal San Carlos;Alajuela;San Carlos;A

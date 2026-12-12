@@ -1,0 +1,10 @@
+# SQL Server / SSMS
+*.ssmssqlproj
+*.suo
+*.user
+.vs/
+
+# Sistema
+.DS_Store
+Thumbs.db
+~$*
